@@ -70,3 +70,7 @@ Use the exact platform/toolchain above. Preserve originals and use synthetic fix
 Read [contributing](CONTRIBUTING.md) before changing the app, and [security/privacy](SECURITY.md) before supplying private data. Use synthetic fixtures for tests. No telemetry, paid API key, or account is required by the app itself. Dependencies, when present, are stated in Requirements.
 
 [MIT license](LICENSE), copyright 2026 netcodermike.
+
+## Machine-readable drift
+
+Use check-json FOLDER MANIFEST to print a JSON array of sorted changes. A clean check prints [] and drift retains the nonzero exit status.
